@@ -1,0 +1,13 @@
+
+.grid {
+  display: grid;
+  
+  grid-template-columns: repeat(5, 1fr);
+  
+  
+  gap: 1.5rem; 
+  
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 1rem 2rem;
+}

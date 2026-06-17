@@ -1,0 +1,38 @@
+.pageWrapper {
+  min-height: 100vh;
+  background-color: #0b0f19; 
+  padding: 1rem;
+}
+
+.container {
+  max-width: 650px;
+  margin: 4rem auto;
+  padding: 2.5rem;
+  background-color: #1e293b; 
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #ffffff;
+}
+
+.text {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #cbd5e1; 
+}
+
+.secondParagraph {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #cbd5e1;
+  margin-top: 1.2rem;
+}
+
+.highlight {
+  color: #ffcc00; 
+  font-weight: bold;
+}
